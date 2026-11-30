@@ -12,3 +12,9 @@ media = float((nota1 + nota2 + nota3 + nota4) / 4)
 
 # Exibe o resultado da média
 print("A média das notas é: ", media)
+
+# Verifica se o aluno foi aprovado
+if media >= 70.00:
+    print("Aluno Aprovado!")
+else:
+    print("Aluno Reprovado!")
